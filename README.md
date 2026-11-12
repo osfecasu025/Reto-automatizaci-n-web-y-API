@@ -13,7 +13,7 @@ Automatización web de registro y compra en Demo Web Shop, y automatización de 
 ## Estructura
 
 ```
-Choycair-mio
+Reto de automatización - Demo Web Shop y API CoffeeShop
 ├── src/main/java/com/fdymain
 │   ├── interactions   acciones pequeñas (clic con espera)
 │   ├── models         datos del usuario, envío y tarjeta
